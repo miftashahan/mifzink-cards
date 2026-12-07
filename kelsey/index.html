@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Kelsey Fan — REALTOR® | Intero Real Estate Services</title>
+<meta name="description" content="Connect with Kelsey Fan — REALTOR® at Intero Real Estate Services. Call, email, connect on Instagram, or save her contact details.">
+<meta name="theme-color" content="#242424">
+<link rel="icon" type="image/png" href="https://mifzink-cards.pages.dev/kelsey/signature.png">
+<link rel="apple-touch-icon" href="https://mifzink-cards.pages.dev/kelsey/signature.png">
+<link rel="canonical" href="https://mifzink-cards.pages.dev/kelsey/">
+<meta property="og:title" content="Kelsey Fan — REALTOR® | Intero Real Estate Services">
+<meta property="og:description" content="Connect with Kelsey Fan — save contact info, call, email, or connect on Instagram.">
+<meta property="og:image" content="https://mifzink-cards.pages.dev/kelsey/kelsey.png">
+<meta property="og:url" content="https://mifzink-cards.pages.dev/kelsey/">
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kelsey Fan — REALTOR® | Intero Real Estate Services">
+<meta name="twitter:description" content="Call, email, connect on Instagram, or save contact information.">
+<meta name="twitter:image" content="https://mifzink-cards.pages.dev/kelsey/kelsey.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal-deep:#171717;
+    --charcoal:#242424;
+    --charcoal-light:#343434;
+    --silver-deep:#a9a9a9;
+    --silver:#e4e4e4;
+    --silver-bright:#ffffff;
+    --white:#ffffff;
+    --white-dim:#d8d8d8;
+    --hairline:rgba(255,255,255,0.35);
+    --shadow-silver:rgba(255,255,255,0.28);
+    --radius-lg:22px;
+    --radius-pill:999px;
+    --font-display:'Cormorant Garamond', serif;
+    --font-ui:'Jost', sans-serif;
+  }
+
+  *{box-sizing:border-box;}
+  html,body{
+    margin:0; padding:0;
+    background:#000;
+    color:var(--white);
+    font-family:var(--font-ui);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    height:100%;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; }
+  }
+
+  .stage{
+    height:100vh; height:100dvh; min-height:570px; width:100%;
+    display:flex; align-items:center; justify-content:center;
+    position:relative;
+    background:var(--charcoal-deep);
+  }
+
+  .device-frame{
+    position:relative; width:100%; height:100vh; height:100dvh; min-height:570px;
+  }
+
+  @media (min-width:640px){
+    .stage{
+      padding:40px 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 0%, rgba(255,255,255,0.14), transparent 60%),
+        var(--charcoal-deep);
+    }
+    .device-frame{
+      width:400px; height:90vh; max-height:880px;
+      border-radius:34px;
+      box-shadow:
+        0 0 0 1px rgba(255,255,255,0.18),
+        0 40px 90px -20px rgba(0,0,0,0.85),
+        0 0 120px -30px var(--shadow-silver);
+      overflow:hidden;
+    }
+  }
+
+  .card{
+    position:relative; width:100%; height:100%;
+    background:linear-gradient(180deg, var(--charcoal) 0%, var(--charcoal-light) 55%, var(--charcoal) 100%);
+    overflow:hidden;
+    display:flex; flex-direction:column;
+  }
+
+  /* ---------- top logo bar ---------- */
+  .top-bar{
+    background:#242424;
+    padding:4.5% 0 3.5%;
+    display:flex; align-items:center; justify-content:center;
+    flex-shrink:0;
+  }
+  .top-bar img{
+    display:block;
+    width:min(80%,290px);
+    height:clamp(36px, 6.3dvh, 58px);
+    object-fit:contain;
+    filter:brightness(0) invert(1);
+  }
+
+  /* ---------- silver-white shimmer bar ---------- */
+  .silver-bar{
+    height:6px; flex-shrink:0;
+    background:linear-gradient(90deg,
+      var(--silver-deep) 0%, var(--silver) 20%, var(--silver-bright) 40%,
+      var(--silver) 60%, var(--silver-deep) 80%, var(--silver) 100%);
+    overflow:hidden; position:relative;
+  }
+  .silver-bar::after{
+    content:''; position:absolute; top:0; left:-45%; width:45%; height:100%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,0.6), transparent);
+    animation:bar-sweep 4.5s ease-in-out infinite;
+  }
+  @keyframes bar-sweep{
+    0%{ transform:translateX(0); }
+    100%{ transform:translateX(330%); }
+  }
+
+  /* ---------- main content ---------- */
+  .content{
+    flex:1 1 auto;
+    min-height:0;
+    display:flex; flex-direction:column; align-items:center;
+    padding:0 6% max(3%, env(safe-area-inset-bottom));
+    overflow:hidden;
+  }
+
+  .photo-stage{
+    position:relative;
+    width:113.64%; /* full card width, beyond the content inset */
+    flex:1 1 auto;
+    min-height:0;
+    display:flex; align-items:center; justify-content:center;
+    margin-top:0;
+    overflow:hidden;
+    isolation:isolate;
+  }
+  .photo-glow{
+    position:absolute; top:50%; left:50%;
+    width:88%; aspect-ratio:1/1;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle, rgba(255,255,255,0.17), transparent 68%);
+    animation:glow-pulse 4s ease-in-out infinite;
+  }
+  @keyframes glow-pulse{
+    0%,100%{ opacity:0.7; transform:translate(-50%,-50%) scale(1); }
+    50%{ opacity:1; transform:translate(-50%,-50%) scale(1.08); }
+  }
+  .photo-stage img{
+    position:absolute; z-index:1;
+    /* Kelsey's source is a wide transparent cutout. Magnify the canvas
+       so the person, rather than the transparent side margins, fills the card. */
+    left:50%; top:0;
+    width:151%; height:100%;
+    object-fit:cover;
+    object-position:50% 0%;
+    /* Fade the lower torso into the charcoal background, not a flat rectangle. */
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 69%,rgba(0,0,0,.86) 78%,rgba(0,0,0,.35) 91%,transparent 100%);
+    mask-image:linear-gradient(to bottom,#000 0%,#000 69%,rgba(0,0,0,.86) 78%,rgba(0,0,0,.35) 91%,transparent 100%);
+    filter:drop-shadow(0 10px 22px rgba(0,0,0,0.30));
+    animation:photo-in 0.9s ease-out 0.15s both;
+  }
+  @keyframes photo-in{
+    from{ opacity:0; transform:translate(-50%,14px); }
+    to{ opacity:1; transform:translate(-50%,0); }
+  }
+
+  /* ---------- signature ---------- */
+  .signature-wrap{
+    width:100%;
+    display:flex; flex-direction:column; align-items:center;
+    flex-shrink:0;
+    margin-top:clamp(-29px,-3.1dvh,-15px);
+    position:relative; z-index:2;
+  }
+  .signature-clip{
+    width:97%; max-width:390px;
+    height:clamp(76px,14dvh,125px);
+    overflow:hidden;
+    animation:sig-wipe 1.3s cubic-bezier(.65,0,.35,1) 0.4s both;
+  }
+  @keyframes sig-wipe{
+    from{ clip-path:inset(0 100% 0 0); }
+    to{ clip-path:inset(0 0% 0 0); }
+  }
+  .signature-clip svg{ width:100%; height:auto; display:block; }
+
+
+
+  .signature-clip{
+  position: relative;
+}
+
+.signature-clip .sig-base{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 1;
+  display:block;
+  filter:brightness(0) invert(1);
+}
+
+.signature-clip .sig-shine{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg,
+    #c9c9c9 0%, #ffffff 25%, #e4e4e4 50%, #ffffff 75%, #c9c9c9 100%);
+  background-size: 250% 100%;
+  -webkit-mask-image: url('https://mifzink-cards.pages.dev/kelsey/signature.png');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  -webkit-mask-position: center;
+  mask-image: url('https://mifzink-cards.pages.dev/kelsey/signature.png');
+  mask-repeat: no-repeat;
+  mask-size: contain;
+  mask-position: center;
+  animation: sigSilverFlow 6s ease-in-out infinite;
+  pointer-events:none;
+  opacity:.36;
+}
+
+@keyframes sigSilverFlow{
+  0%   { background-position: 0% 0%; }
+  50%  { background-position: 100% 0%; }
+  100% { background-position: 0% 0%; }
+}
+
+  @keyframes btn-in{
+    from{ opacity:0; transform:translateY(10px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+
+  /* ---------- CTA + icon buttons ---------- */
+  .cta-wrap{
+    width:100%; flex-shrink:0;
+    margin-top:3%;
+    opacity:0; transform:translateY(10px);
+    animation:btn-in 0.6s ease-out 2.0s forwards;
+  }
+  .cta-btn{
+    display:block; width:100%;
+    text-align:center;
+    padding:13px 0; min-height:46px;
+    border-radius:var(--radius-pill);
+    background:linear-gradient(180deg, var(--silver-bright), var(--silver));
+    color:var(--charcoal-deep);
+    font-family:var(--font-ui);
+    font-weight:600;
+    font-size:14px;
+    letter-spacing:0.5px;
+    text-decoration:none;
+    box-shadow:0 8px 20px -8px rgba(0,0,0,0.5);
+  }
+
+  .icon-buttons{
+    width:100%;
+    display:flex; gap:8px;
+    margin-top:2.5%; flex-shrink:0;
+  }
+  .icon-btn{
+    flex:1;
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    padding:11px 0; min-height:44px; min-width:0;
+    border-radius:var(--radius-pill);
+    border:1.4px solid var(--hairline);
+    color:var(--white);
+    text-decoration:none;
+    font-family:var(--font-ui);
+    font-size:12px;
+    letter-spacing:0.3px;
+    opacity:0; transform:translateY(10px);
+    animation:btn-in 0.6s ease-out forwards;
+  }
+  .icon-btn svg{ width:15px; height:15px; flex-shrink:0; }
+  .icon-btn:nth-child(1){ animation-delay:2.1s; }
+  .icon-btn:nth-child(2){ animation-delay:2.2s; }
+  .icon-btn:nth-child(3){ animation-delay:2.3s; }
+  .icon-btn:active{ transform:scale(0.95); }
+
+  .bottom-pad{ height:1.4%; flex-shrink:0; }
+
+  @media (max-height:680px){
+    .top-bar{ padding:3.5% 0 2.5%; }
+    .cta-wrap{ margin-top:3%; }
+  }
+
+  /* Contact details: compact text, with the reference's pill buttons below. */
+  .contact-details{
+    flex-shrink:0; width:100%; text-align:center;
+    font-size:clamp(11px,3.2vw,13px); line-height:1.55;
+    letter-spacing:.12px; color:var(--white-dim);
+    margin-top:1%; animation:btn-in .6s ease-out 1.5s both;
+  }
+  .contact-details a{color:inherit;text-decoration:none;white-space:nowrap;}
+  .contact-details a:hover{text-decoration:underline;}
+  .contact-details .separator{opacity:.55;padding:0 5px;}
+  .cta-btn,.icon-btn{transition:background .2s,border-color .2s,transform .2s;}
+  .cta-btn:hover{background:#fff;}
+  .cta-btn:active{transform:scale(.98);}
+  .icon-btn:hover{background:rgba(255,255,255,.08);border-color:#fff;}
+  a:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+  @media(max-width:360px){
+    .icon-buttons{gap:5px;}
+    .icon-btn{font-size:11px;gap:4px;letter-spacing:0;}
+  }
+  @media(max-height:680px){
+    .signature-clip{height:clamp(72px,13dvh,92px);}
+    .cta-btn{padding:10px 0;}
+    .contact-details{line-height:1.4;}
+    .bottom-pad{height:0;}
+  }
+  @media(min-width:640px) and (max-height:650px){
+    .stage{padding:12px 0;min-height:594px;}
+    .device-frame{height:calc(100dvh - 24px);min-height:570px;}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important;}
+    .photo-stage img{transform:translateX(-50%);opacity:1;}
+    .signature-clip{clip-path:none;}
+    .cta-wrap,.icon-btn{opacity:1;transform:none;}
+  }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="device-frame">
+    <main class="card" aria-label="Kelsey Fan digital business card">
+      <div class="silver-bar" aria-hidden="true"></div>
+      <div class="top-bar">
+        <img src="https://mifzink-cards.pages.dev/kelsey/intero.png" alt="Intero Real Estate Services" fetchpriority="high">
+      </div>
+      <div class="content">
+        <div class="photo-stage">
+          <div class="photo-glow" aria-hidden="true"></div>
+          <img src="https://mifzink-cards.pages.dev/kelsey/kelsey.png" alt="Kelsey Fan" fetchpriority="high">
+        </div>
+        <div class="signature-wrap">
+          <div class="signature-clip">
+            <img src="https://mifzink-cards.pages.dev/kelsey/signature.png" alt="Kelsey Fan — REALTOR®" class="sig-base">
+            <div class="sig-shine" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div class="contact-details">
+          <div><a href="tel:+14089033340">(408) 903-3340</a><span class="separator" aria-hidden="true">|</span><a href="mailto:kfan@intero.com">kfan@intero.com</a></div>
+          <div>Instagram: <a href="https://www.instagram.com/realtorkelseyfan/" target="_blank" rel="noopener noreferrer">@realtorkelseyfan</a></div>
+        </div>
+        <div class="cta-wrap">
+          <a href="#" class="cta-btn" id="addContactBtn">Add to Contact</a>
+        </div>
+        <div class="icon-buttons">
+          <a href="tel:+14089033340" class="icon-btn" aria-label="Call (408) 903-3340">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call
+          </a>
+          <a href="mailto:kfan@intero.com" class="icon-btn" aria-label="Email kfan@intero.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+            Email
+          </a>
+          <a href="https://www.instagram.com/realtorkelseyfan/" class="icon-btn" target="_blank" rel="noopener noreferrer" aria-label="Instagram @realtorkelseyfan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            Instagram
+          </a>
+        </div>
+        <div class="bottom-pad" aria-hidden="true"></div>
+      </div>
+      <div class="silver-bar" aria-hidden="true"></div>
+    </main>
+  </div>
+</div>
+<script>
+  document.getElementById('addContactBtn').addEventListener('click', (e) => {
+    e.preventDefault();
+    const vcard = [
+      'BEGIN:VCARD','VERSION:3.0',
+      'N:Fan;Kelsey;;;',
+      'FN:Kelsey Fan',
+      'ORG:Intero Real Estate Services',
+      'TITLE:REALTOR',
+      'TEL;TYPE=CELL:+14089033340',
+      'EMAIL;TYPE=INTERNET:kfan@intero.com',
+      'URL:https://mifzink-cards.pages.dev/kelsey/',
+      'X-SOCIALPROFILE;TYPE=instagram:https://www.instagram.com/realtorkelseyfan/',
+      'END:VCARD',''
+    ].join('\r\n');
+    const blob = new Blob([vcard], {type:'text/vcard;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'Kelsey_Fan.vcf';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 30000);
+  });
+</script>
+</body>
+</html>
